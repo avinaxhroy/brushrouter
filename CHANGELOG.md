@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.0] - 2026-11-30
+
+- **History, replay & stats:** persistent generation history with `br history`, `br replay`, and `br stats`, plus MCP `generation_history`, `replay_generation`, and `usage_stats`; batch results, seeds, reference images, masks, latency, success rates, and spend are preserved.
+- **Batch prompt workflows:** recipes, looks, values/twists, brainstorm fan-out, per-item reference images/masks, seed validation, and incompatibility previews in CLI and MCP batch generation.
+- **Direct providers & editing:** added OpenAI Images, Gemini API, Replicate, and ComfyUI routes with inpainting support, output-extension detection, model/dimension normalization, and safer free-vs-metered routing.
+- **SDK, onboarding & hardening:** TypeScript declarations for package exports, non-interactive setup/doctor/update fixes, custom-recipe validation and trust handling, broader redaction, Windows compatibility, and synced docs/help/rules.
+
 ## [0.2.5] - 2026-10-29
 
 - **Prompt library creativity & agent ergonomics:** added direct `recipe`/`look`/`values`/`twist`/`includeNegatives` support to MCP `generate_image` and CLI `gen` (auto-mapping `ratio` to `size`), added `composePrompt()` to layer any look's `styleLock`/`doNotClone` onto any job layout, exposed native MCP `prompts` (`prompts/list`, `prompts/get`) and `resources` (`brushrouter://categories`, `brushrouter://slots`, `brushrouter://recipes[/<id>]`), added diverse `mode: "brainstorm"` / `diverse: true` exploration and zero-hit `suggestions`, relaxed aesthetic slots in `fill()` into open creative suggestions (keeping strict validation on `ratio`), and layered optional user/project custom recipes from `~/.config/brushrouter/recipes/` and `.brushrouter/recipes/` (plus `BRUSHROUTER_EXTRA_RECIPES_DIRS`) on top of built-ins.
